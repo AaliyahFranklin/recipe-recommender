@@ -1,0 +1,20 @@
+services:
+  db:
+    image: mongo:7
+    volumes:
+      - mongo_data:/data/db      # keeps your favorites after the containers stop
+
+  web:
+    build: .
+    ports:
+      - "5001:5000"              # open http://localhost:5001
+    environment:
+      - MONGO_HOST=db            # the service name above is the hostname
+      - FLASK_DEBUG=1            # auto-reload when you edit files
+    volumes:
+      - .:/app                   # container uses your live files, so no rebuild for edits
+    depends_on:
+      - db
+
+volumes:
+  mongo_data:

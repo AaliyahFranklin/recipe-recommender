@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Recommender</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <h1>What's in your kitchen?</h1>
+    <p class="subtitle">Type what you have and get a few recipes to cook.</p>
+
+    <!-- Tabs: switch between the two sections below -->
+    <nav class="tabs">
+      <button class="tab active" data-tab="suggestions" aria-pressed="true">Suggestions</button>
+      <button class="tab" data-tab="favorites" aria-pressed="false">Favorites</button>
+    </nav>
+
+    <section id="suggestions">
+      <form id="ingredient-form">
+        <input id="ingredients" type="text" placeholder="eggs, spinach, cheese"
+               aria-label="Ingredients, separated by commas" autocomplete="off">
+        <button type="submit" id="find-btn" class="primary">Find recipes</button>
+      </form>
+      <p id="status" role="status"></p>
+      <div id="results"></div>
+    </section>
+
+    <section id="favorites" hidden>
+      <p id="fav-status" role="status"></p>
+      <div id="favorites-list"></div>
+    </section>
+  </main>
+
+  <div id="toast" role="status"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
