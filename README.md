@@ -1,10 +1,5 @@
 # Recipe Recommender
-<<<<<<< HEAD
-
-
-=======
 Project for CS322 - Intro to Software Engineering
->>>>>>> 7108f99ec15c99b155b9617a659104a985c30228
 
 Type the ingredients you have, get nine AI-suggested recipes, and save your favorites with notes.
 
