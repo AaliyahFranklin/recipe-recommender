@@ -1,6 +1,5 @@
 # Recipe Recommender
-
-github: https://github.com/AaliyahFranklin/recipe-recommender
+Project for CS322 - Intro to Software Engineering
 
 Type the ingredients you have, get nine AI-suggested recipes, and save your favorites with notes.
 
