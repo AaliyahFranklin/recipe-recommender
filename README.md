@@ -1,9 +1,12 @@
 # Recipe Recommender
 
-github: https://github.com/AaliyahFranklin/recipe-recommender
-Canvas video: <paste your video link>
+
 
 Type the ingredients you have, get nine AI-suggested recipes, and save your favorites with notes.
+
+![recommendations](screenshots/recommendations.png)
+![favorites](screenshots/favorites.png)
+
 
 ## Tech stack
 - Docker + Docker Compose (two containers: Flask app and MongoDB)
